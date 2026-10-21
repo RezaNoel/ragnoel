@@ -84,7 +84,7 @@ Question:
 
 # ---------- Main ----------
 if __name__ == "__main__":
-    pdf_path = "../data/hr_policy.pdf"
+    pdf_path = "./hr_policy.pdf"
 
     print("Loading PDF...")
     text = read_pdf(pdf_path)
